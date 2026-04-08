@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+pydantic
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+pydantic
